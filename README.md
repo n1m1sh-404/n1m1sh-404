@@ -8,9 +8,6 @@ moments that come with it.
 Oh and by the way...Yes, I can do frontend, i just have better things to fight wiht my time. 
 :)
 
-# 💫 About Me:
-<br>
-
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nimish._.k) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nimishcodes64@gmail.com) 
